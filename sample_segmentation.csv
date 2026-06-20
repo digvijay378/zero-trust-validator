@@ -1,0 +1,5 @@
+src,dst,expected,identity_scope
+app1,app2,block,none
+finance,cardholder,allow_only,finance-traders
+dev,prod,block,none
+remote,internal,allow_only,ztna-users
